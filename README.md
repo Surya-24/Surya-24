@@ -1,87 +1,43 @@
-<!-- The cards are built from scripts/content.mjs. Edit that file and run: node scripts/build.mjs -->
-
 <p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/header-mobile.svg">
-    <img src="assets/header.svg" width="824" alt="Sai Surya Mada. AI engineer and M.Sc. AI student at THWS, Germany. I build LLM systems that answer from real sources, keep personal data out of the prompt, and get tested before anyone relies on them.">
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Sai%20Surya%20Mada&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Agentic%20AI&descAlignY=60&descSize=16" alt="Sai Surya Mada" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mada-sai-surya"><img src="assets/link-linkedin.svg" width="168" alt="LinkedIn"></a>
-  <a href="mailto:saisuryamada@gmail.com"><img src="assets/link-email.svg" width="168" alt="Email"></a>
-  <a href="https://www.kaggle.com/competitions/google-tunix-hackathon/writeups/new-writeup-1767560834117"><img src="assets/link-kaggle.svg" width="168" alt="Kaggle write-up"></a>
-</p>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/sec-now-mobile.svg">
-    <img src="assets/sec-now.svg" width="824" alt="01. Right now">
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Self-hosted+LLM+assistants+that+cite+their+sources;Agentic+workflows+with+LangGraph+%2B+MCP;M.Sc.+Artificial+Intelligence+%40+THWS%2C+Germany" alt="Typing intro" />
 </p>
 
 <p align="center">
-  <img src="assets/role-1.svg" width="410" alt="AI Engineer at AIOLIA, an EU-funded research project at THWS, since October 2026. Self-hosted chatbot teaching AI ethics and the EU AI Act, with hybrid search and guardrails.">
-  <img src="assets/role-2.svg" width="410" alt="AI Developer at Bearings Research Lab and QPT Messtechnik GmbH, since November 2025. Quote preparation cut from 20 to 30 minutes to under one minute.">
-  <img src="assets/role-3.svg" width="410" alt="Robotics and RL research assistant, Humanoid Robotics Lab, THWS, March to September 2026. Taught a Booster T1 humanoid to walk with PPO in NVIDIA Isaac.">
-  <img src="assets/role-4.svg" width="410" alt="Machine Learning Engineer at HCLTech, Noida, November 2023 to November 2024.">
+  <a href="https://www.linkedin.com/in/mada-sai-surya"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:saisuryamada@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.kaggle.com/competitions/google-tunix-hackathon/writeups/new-writeup-1767560834117"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <img src="https://komarev.com/ghpvc/?username=surya-24&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
-<br>
+### 👋 About me
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/sec-work-mobile.svg">
-    <img src="assets/sec-work.svg" width="824" alt="02. Selected work, 2025 to 2026">
-  </picture>
+I'm an AI engineer and M.Sc. AI student at **THWS, Germany**. I build LLM systems that answer from real sources, keep personal data private, and get tested before anyone relies on them.
+
+- 🔭 **Now:** AI Engineer on **AIOLIA**, an EU-funded research project, building a self-hosted EU AI Act tutor with LangGraph, hybrid RAG and guardrails
+- ⚙️ **Also:** AI Developer for **QPT Messtechnik**, where my LLM quoting assistant cut offer prep from 20–30 min to **under 1 min**
+- 🤖 **Before:** taught a humanoid robot to walk with PPO in NVIDIA Isaac (THWS), and ML Engineer at **HCLTech**
+- 💬 **Ask me about:** RAG, agents, LLM evaluation, computer vision
+
+### 🚀 Recent projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Agentic Analytics Platform](https://github.com/Surya-24/Automated-Analytics) | Multi-agent SQL & ETL with self-healing queries and a Docker sandbox | LangGraph · PostgreSQL · Docker |
+| [MAUS-Assistent](https://github.com/Surya-24/Werkstaaten-main) | Hackathon: chat-based assessments turned into a PDF plan, with names pseudonymised | Streamlit · RAG · Gemini |
+| [Gemma 3 + GRPO](https://www.kaggle.com/competitions/google-tunix-hackathon/writeups/new-writeup-1767560834117) | Kaggle: RL fine-tuning of Gemma 3 2B with LoRA and GRPO on a TPU | JAX · Tunix |
+| [Medical Image Benchmark](https://github.com/Surya-24/DL-Repo) | 4 CNNs across 5 medical datasets, including my own SlimResNet | PyTorch |
+| [MigrantNav](https://github.com/Surya-24/NLP) | Fully local legal-aid assistant for EU asylum law, built on a Neo4j graph | Neo4j · Ollama |
+| [Explainable Pneumonia Detection](https://github.com/Surya-24/Explainable-AI-for-Pneumonia-Detection-using-Chest-X-Ray-Images) | DenseNet-121 at 89.4% accuracy, explained with Grad-CAM and LIME | PyTorch |
+| [Waterfowl Detection](https://github.com/Surya-24/Waterfowl-Detection-----Object-Detection-on-Thermal-UAV-Imagery) | Faster R-CNN on thermal drone imagery, F1 0.904 | PyTorch |
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,pytorch,tensorflow,sklearn,opencv,fastapi,react,nodejs,docker,githubactions,postgres,linux,git" alt="Skills" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/Surya-24/Automated-Analytics"><img src="assets/project-1.svg" width="410" alt="Agentic Analytics Platform: a LangGraph multi-agent system for SQL and ETL with self-healing queries and a Docker sandbox."></a>
-  <a href="https://github.com/Surya-24/Werkstaaten-main"><img src="assets/project-2.svg" width="410" alt="MAUS-Assistent: chat-based assessment with RAG and pseudonymisation that exports an integration plan as a PDF."></a>
-  <a href="https://github.com/Surya-24/DL-Repo"><img src="assets/project-3.svg" width="410" alt="Medical Image Benchmark: four CNNs across five medical datasets in one config-driven PyTorch pipeline."></a>
-  <a href="https://www.kaggle.com/competitions/google-tunix-hackathon/writeups/new-writeup-1767560834117"><img src="assets/project-4.svg" width="410" alt="Gemma 3 tuned with GRPO and LoRA on a TPU for Google's Tunix hackathon."></a>
-  <a href="https://github.com/Surya-24/NLP"><img src="assets/project-5.svg" width="410" alt="MigrantNav: a fully local legal-aid assistant for EU asylum law using a Neo4j knowledge graph."></a>
-  <a href="https://github.com/Surya-24/Explainable-AI-for-Pneumonia-Detection-using-Chest-X-Ray-Images"><img src="assets/project-6.svg" width="410" alt="Explainable Pneumonia Detection: DenseNet-121 with Grad-CAM and LIME, 89.4% accuracy."></a>
-  <a href="https://github.com/Surya-24/Waterfowl-Detection-----Object-Detection-on-Thermal-UAV-Imagery"><img src="assets/project-7.svg" width="410" alt="Waterfowl from the Air: Faster R-CNN on thermal drone imagery, F1 0.904."></a>
-  <a href="https://github.com/riyazbiju/WEATHER-AND-PILOTS"><img src="assets/project-8.svg" width="410" alt="SKYBRIEF: a Prefect pipeline over 231 weather sources with Gaussian process and Neural ODE forecasting."></a>
-</p>
-
-<p align="center">
-  <sub>
-    Also from 2025: <a href="https://github.com/Surya-24/Implementing-and-Analyzing--VAE-on-CelebA">β-VAE on CelebA</a> ·
-    <a href="https://github.com/Surya-24/Sensor-Fusion---Particle-Filter">multi-object particle filter</a> ·
-    <a href="https://github.com/Surya-24/Mastering-Blackjack-with-Reinforcement-Learning">blackjack with Q-learning and SARSA</a>
-  </sub>
-</p>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/sec-how-mobile.svg">
-    <img src="assets/sec-how.svg" width="824" alt="03. How I build LLM systems">
-  </picture>
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/pipeline-mobile.svg">
-    <img src="assets/pipeline.svg" width="824" alt="Five steps: guard the input, route with a LangGraph agent, retrieve or act with MCP tools, generate with a self-hosted model, then check grounding and citations.">
-  </picture>
-</p>
-
-<br>
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 700px)" srcset="assets/sec-kit-mobile.svg">
-    <img src="assets/sec-kit.svg" width="824" alt="04. Toolkit">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/toolkit-1.svg" width="410" alt="Language models and agents: LangGraph, LangChain, MCP, vLLM, Ollama, Hugging Face, LoRA and GRPO, NeMo Guardrails, Presidio, LLM-as-a-Judge. Retrieval and data: Qdrant, Neo4j, FAISS, ChromaDB, PostgreSQL, Docling, Prefect, Pandas.">
-  <img src="assets/toolkit-2.svg" width="410" alt="Machine learning: PyTorch, scikit-learn, OpenCV, NVIDIA Isaac, Whisper, Grad-CAM and LIME, Gaussian processes. Shipping: Python, Java, SQL, FastAPI, Streamlit, React, Node.js, Docker, Jenkins, GitHub Actions, pytest, Linux.">
-  <img src="assets/education.svg" width="410" alt="Education: M.Sc. Artificial Intelligence at THWS (2025 to now); Bachelor's in Artificial Intelligence at VIT Bhopal (2019 to 2024); Google Data Analytics Certificate. Speaks English and German (B1).">
-  <a href="mailto:saisuryamada@gmail.com"><img src="assets/contact.svg" width="410" alt="Say hello: saisuryamada@gmail.com"></a>
-</p>
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
